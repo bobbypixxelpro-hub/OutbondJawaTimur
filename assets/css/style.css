@@ -890,6 +890,99 @@ section {
   object-fit: cover;
 }
 
+.lj-article-content h3 {
+  font-size: 1.15rem;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+  color: var(--lj-forest-mid);
+}
+
+.lj-article-content ul,
+.lj-article-content ol {
+  color: #34423d;
+  padding-left: 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.lj-article-content li + li {
+  margin-top: 0.35rem;
+}
+
+.lj-summary-box {
+  background-color: var(--lj-sage-light);
+  border: 1px solid rgba(11, 59, 44, 0.14);
+  border-left: 4px solid var(--lj-forest-deep);
+  border-radius: 14px;
+  padding: 1.25rem 1.35rem;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.lj-summary-box ul {
+  margin-bottom: 0;
+}
+
+.lj-baca-juga {
+  background-color: var(--lj-sand-cream);
+  border-left: 4px solid var(--lj-terracotta);
+  border-radius: 0 12px 12px 0;
+  padding: 0.85rem 1.15rem;
+  margin: 1.35rem 0;
+  font-size: 0.96rem;
+  color: var(--lj-ink);
+}
+
+.lj-baca-juga a {
+  color: var(--lj-forest-deep);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lj-baca-juga a:hover {
+  color: var(--lj-terracotta-dark);
+}
+
+.lj-article-figure {
+  margin: 1.65rem 0;
+  background-color: var(--lj-sand-cream);
+  border: 1px solid var(--lj-border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.lj-article-figure img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.lj-article-figure figcaption {
+  padding: 0.7rem 1rem;
+  font-size: 0.86rem;
+  color: var(--lj-muted);
+  text-align: center;
+  border-top: 1px solid var(--lj-border);
+}
+
+.lj-article-table {
+  margin-bottom: 0;
+  font-size: 0.94rem;
+}
+
+.lj-article-table thead th {
+  background-color: var(--lj-forest-deep);
+  color: #fff;
+  font-weight: 600;
+  border-color: rgba(255, 255, 255, 0.15);
+  padding: 0.75rem 1rem;
+}
+
+.lj-article-table tbody td {
+  padding: 0.72rem 1rem;
+  vertical-align: middle;
+  color: #2b3833;
+}
+
 /* ==========================================================================
    Gallery Grid
    ========================================================================== */
