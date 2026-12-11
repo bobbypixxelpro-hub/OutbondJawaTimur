@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Panduan Outbound Jawa Timur — LokaJatim Outbound</title>
+  <meta name="description" content="Kumpulan artikel panduan lokasi outbound di Batu, Malang, Trawas, Pacet, tips team building, persiapan rafting, dan agenda gathering Jawa Timur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top lj-navbar" aria-label="Navigasi Utama">
+    <div class="container">
+      <a class="navbar-brand lj-brand" href="index.html">
+        <span class="lj-brand-mark"><i class="bi bi-compass-fill"></i></span>
+        <span>LokaJatim<span class="text-terracotta">.</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang-kami.html">Tentang Kami</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="paket.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Paket</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item fw-semibold" href="paket.html"><i class="bi bi-grid-fill text-terracotta"></i> Semua Jenis Outbound</a></li>
+              <li><hr class="dropdown-divider my-1" /></li>
+              <li><a class="dropdown-item" href="paket-team-building.html"><i class="bi bi-people-fill text-forest"></i> Team Building &amp; Corporate</a></li>
+              <li><a class="dropdown-item" href="paket-rafting.html"><i class="bi bi-water text-forest"></i> Rafting &amp; Tubing Sungai</a></li>
+              <li><a class="dropdown-item" href="paket-kids-edukasi.html"><i class="bi bi-backpack2-fill text-forest"></i> Outbound Kids &amp; Sekolah</a></li>
+              <li><a class="dropdown-item" href="paket-paintball.html"><i class="bi bi-bullseye text-forest"></i> Paintball &amp; High Rope</a></li>
+              <li><a class="dropdown-item" href="paket-family-gathering.html"><i class="bi bi-emoji-smile-fill text-forest"></i> Family Gathering &amp; Fun Games</a></li>
+              <li><a class="dropdown-item" href="paket-bromo-camping.html"><i class="bi bi-sunrise-fill text-forest"></i> Adventure Bromo &amp; Camping</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">Blog</a></li>
+        </ul>
+        <div class="d-flex">
+          <a href="https://wa.me/6282211221909?text=Halo%20Admin%20LokaJatim%20Outbound,%20saya%20ingin%20konsultasi%20paket%20outbound." target="_blank" rel="noopener noreferrer" class="btn btn-terracotta lj-navbar-cta">
+            <i class="bi bi-whatsapp"></i> Konsultasi Gratis
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header + Breadcrumb -->
+  <section class="lj-page-header">
+    <div class="container position-relative" style="z-index: 2;">
+      <nav class="lj-breadcrumb" aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Blog</li>
+        </ol>
+      </nav>
+      <h1>Blog &amp; Inspirasi Outbound Jawa Timur</h1>
+      <p>Artikel praktis seputar rekomendasi destinasi outbound, tips merancang acara kantor dan sekolah, hingga panduan keselamatan di alam terbuka.</p>
+    </div>
+  </section>
+
+  <!-- Search Bar & Blog List (Tanpa kategori, diganti search bar) -->
+  <section class="section-py bg-sand">
+    <div class="container">
+      <div class="lj-search-box">
+        <label for="blogSearchInput" class="visually-hidden">Cari artikel outbound</label>
+        <div class="lj-search-input-group">
+          <i class="bi bi-search text-forest fs-5"></i>
+          <input type="search" id="blogSearchInput" placeholder="Cari artikel (misal: Batu, Rafting, Team Building, Bromo, Sekolah)..." autocomplete="off" />
+          <button type="button" id="blogSearchClear" class="btn btn-sm btn-light rounded-pill d-none" aria-label="Hapus pencarian">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <div id="blogResultCount" class="text-center small text-muted-custom mt-2">Menampilkan 6 artikel pilihan</div>
+      </div>
+
+      <div class="row g-4" id="blogGrid">
+        <div class="col-md-6 col-lg-4" data-blog-item data-blog-keywords="lokasi outbound batu malang coban rondo talun selecta trawas">
+          <article class="lj-card">
+            <div class="lj-card-media">
+              <img src="assets/img/blog-lokasi-batu.webp" alt="Rekomendasi Lokasi Outbound Sejuk di Batu dan Malang" />
+            </div>
+            <div class="lj-card-body">
+              <div class="small text-muted-custom mb-2"><i class="bi bi-calendar3 text-terracotta me-1"></i> 10 Desember 2026 &bull; 5 mnt baca</div>
+              <h2 class="h5 mb-2"><a href="blog-lokasi-batu.html" class="text-dark">5 Rekomendasi Lokasi Outbound Sejuk di Batu &amp; Malang</a></h2>
+              <p class="text-muted-custom small mb-3">Mengenal keunggulan Coban Rondo, Coban Talun, Selecta, hingga Pujon untuk acara gathering kantor maupun sekolah.</p>
+              <div class="lj-card-footer-meta">
+                <a href="blog-lokasi-batu.html" class="fw-semibold text-forest small">Baca Artikel <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-blog-item data-blog-keywords="team building manfaat karyawan perusahaan produktivitas komunikasi">
+          <article class="lj-card">
+            <div class="lj-card-media">
+              <img src="assets/img/blog-manfaat-teambuilding.webp" alt="Manfaat Team Building Rutin bagi Kekompakan Perusahaan" />
+            </div>
+            <div class="lj-card-body">
+              <div class="small text-muted-custom mb-2"><i class="bi bi-calendar3 text-terracotta me-1"></i> 6 Desember 2026 &bull; 4 mnt baca</div>
+              <h2 class="h5 mb-2"><a href="blog-manfaat-teambuilding.html" class="text-dark">Mengapa Team Building Rutin Efektif Meningkatkan Sinergi Kerja?</a></h2>
+              <p class="text-muted-custom small mb-3">Mengupas dampak experiential learning terhadap komunikasi lintas divisi, rasa saling percaya, dan semangat kerja tim.</p>
+              <div class="lj-card-footer-meta">
+                <a href="blog-manfaat-teambuilding.html" class="fw-semibold text-forest small">Baca Artikel <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-blog-item data-blog-keywords="rafting arung jeram sungai kaliwatu kasembon songa aman pemula">
+          <article class="lj-card">
+            <div class="lj-card-media">
+              <img src="assets/img/blog-rafting-jatim.webp" alt="Panduan Aman Rafting Pemula di Sungai Jawa Timur" />
+            </div>
+            <div class="lj-card-body">
+              <div class="small text-muted-custom mb-2"><i class="bi bi-calendar3 text-terracotta me-1"></i> 2 Desember 2026 &bull; 5 mnt baca</div>
+              <h2 class="h5 mb-2"><a href="blog-panduan-rafting.html" class="text-dark">Panduan Aman Rafting Pemula di Sungai Kaliwatu, Kasembon &amp; Songa</a></h2>
+              <p class="text-muted-custom small mb-3">Hal penting sebelum turun ke sungai: cara memilih perlengkapan safety, memahami aba-aba skipper, dan pakaian yang disarankan.</p>
+              <div class="lj-card-footer-meta">
+                <a href="blog-panduan-rafting.html" class="fw-semibold text-forest small">Baca Artikel <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-blog-item data-blog-keywords="outbound anak sekolah tk sd edukasi aman pacet trawas batu">
+          <article class="lj-card">
+            <div class="lj-card-media">
+              <img src="assets/img/blog-outbound-anak.webp" alt="Tips Memilih Program Outbound Edukatif untuk Siswa Sekolah" />
+            </div>
+            <div class="lj-card-body">
+              <div class="small text-muted-custom mb-2"><i class="bi bi-calendar3 text-terracotta me-1"></i> 28 November 2026 &bull; 4 mnt baca</div>
+              <h2 class="h5 mb-2"><a href="blog-outbound-anak.html" class="text-dark">Tips Memilih Program Outbound Edukatif yang Aman untuk Siswa</a></h2>
+              <p class="text-muted-custom small mb-3">Panduan guru dan komite sekolah mengecek rasio pendamping, kesesuaian permainan usia, hingga menu konsumsi anak.</p>
+              <div class="lj-card-footer-meta">
+                <a href="blog-outbound-anak.html" class="fw-semibold text-forest small">Baca Artikel <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-blog-item data-blog-keywords="bromo camping glamping sunrise jeep 4x4 rombongan kantor">
+          <article class="lj-card">
+            <div class="lj-card-media">
+              <img src="assets/img/paket-bromo.webp" alt="Persiapan Gathering dan Glamping Sunrise Bromo" />
+            </div>
+            <div class="lj-card-body">
+              <div class="small text-muted-custom mb-2"><i class="bi bi-calendar3 text-terracotta me-1"></i> 21 November 2026 &bull; 5 mnt baca</div>
+              <h2 class="h5 mb-2"><a href="blog-glamping-bromo.html" class="text-dark">Persiapan Gathering &amp; Glamping Sunrise Bromo untuk Rombongan</a></h2>
+              <p class="text-muted-custom small mb-3">Strategi memilih bulan terbaik, perlengkapan penghangat suhu dingin, serta alur jadwal jeep agar acara tetap nyaman.</p>
+              <div class="lj-card-footer-meta">
+                <a href="blog-glamping-bromo.html" class="fw-semibold text-forest small">Baca Artikel <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-blog-item data-blog-keywords="family gathering prigen trawas checklist panitia fun games">
+          <article class="lj-card">
+            <div class="lj-card-media">
+              <img src="assets/img/paket-gathering.webp" alt="Checklist Penting Panitia Sebelum Menggelar Family Gathering di Prigen" />
+            </div>
+            <div class="lj-card-body">
+              <div class="small text-muted-custom mb-2"><i class="bi bi-calendar3 text-terracotta me-1"></i> 15 November 2026 &bull; 4 mnt baca</div>
+              <h2 class="h5 mb-2"><a href="blog-persiapan-gathering.html" class="text-dark">Checklist Panitia Sebelum Menggelar Family Gathering di Prigen</a></h2>
+              <p class="text-muted-custom small mb-3">Langkah sistematis bagi panitia internal agar acara keluarga besar perusahaan berjalan tepat waktu dan meriah.</p>
+              <div class="lj-card-footer-meta">
+                <a href="blog-persiapan-gathering.html" class="fw-semibold text-forest small">Baca Artikel <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="blogEmptyState" class="text-center py-5 d-none">
+        <div class="lj-icon-box mx-auto mb-3"><i class="bi bi-search"></i></div>
+        <h3 class="h5">Artikel Tidak Ditemukan</h3>
+        <p class="text-muted-custom mb-3">Coba gunakan kata kunci lain seperti "Batu", "Rafting", "Bromo", atau "Sekolah".</p>
+        <button type="button" id="blogResetBtn" class="btn btn-outline-forest btn-sm">Tampilkan Semua Artikel</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="lj-footer">
+    <div class="container">
+      <div class="row gy-4 pb-4 border-bottom border-light border-opacity-10">
+        <div class="col-lg-4">
+          <a class="lj-brand text-white mb-3" href="index.html">
+            <span class="lj-brand-mark"><i class="bi bi-compass-fill"></i></span>
+            <span>LokaJatim<span class="text-terracotta">.</span></span>
+          </a>
+          <p class="small mb-3" style="max-width: 340px;">Provider outbound, team building, rafting, dan gathering tepercaya di Jawa Timur.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Navigasi</h6>
+          <ul class="lj-footer-links small">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+            <li><a href="paket.html">Semua Paket</a></li>
+            <li><a href="galeri.html">Galeri Foto</a></li>
+            <li><a href="blog.html">Blog &amp; Tips</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6>Jenis Outbound</h6>
+          <ul class="lj-footer-links small">
+            <li><a href="paket-team-building.html">Team Building &amp; Corporate</a></li>
+            <li><a href="paket-rafting.html">Rafting &amp; Tubing Sungai</a></li>
+            <li><a href="paket-kids-edukasi.html">Outbound Kids &amp; Sekolah</a></li>
+            <li><a href="paket-paintball.html">Paintball &amp; High Rope</a></li>
+            <li><a href="paket-bromo-camping.html">Adventure Bromo &amp; Camping</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6>Hubungi Kami</h6>
+          <ul class="lj-footer-links small">
+            <li><i class="bi bi-geo-alt-fill text-terracotta me-2"></i>Jl. Panglima Sudirman No. 88, Kota Batu, Jawa Timur</li>
+            <li><i class="bi bi-whatsapp text-terracotta me-2"></i><a href="https://wa.me/6282211221909" target="_blank" rel="noopener noreferrer">+62-822-1122-1909</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-3 text-center small opacity-75">
+        <span>&copy; 2026 LokaJatim Outbound. Seluruh hak cipta dilindungi.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lj-floating-actions">
+    <button type="button" id="backToTopBtn" class="lj-float-top" aria-label="Kembali ke atas"><i class="bi bi-arrow-up"></i></button>
+    <a href="https://wa.me/6282211221909?text=Halo%20Admin%20LokaJatim%20Outbound,%20saya%20ingin%20konsultasi%20paket%20outbound." target="_blank" rel="noopener noreferrer" class="lj-float-wa" aria-label="Chat via WhatsApp">
+      <i class="bi bi-whatsapp fs-5"></i><span class="lj-float-wa-text">Chat WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
